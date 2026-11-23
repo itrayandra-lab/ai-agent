@@ -1,0 +1,19 @@
+node_modules
+data
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+.claude
+3D karakter
+_rahasia-lokal
+_arsip-kode
+_arsip-sampah
+arsip-dummy
+docs
+test
+*.log
+Dockerfile
+docker-compose*.yml
+.dockerignore

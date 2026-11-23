@@ -1,0 +1,35 @@
+/* Komposer dock lama (versi A: .cmdbar, #goalq, #goalgo) dihapus dari tampilan; satu-satunya komposer = komponen Obrolan (#pmIn). Gaya yang tinggal ada di sini hanya untuk arsip. */
+/* dari app.css */ .cmdbar { position: absolute; z-index: 3; left: 50%; transform: translateX(-50%); bottom: 18px; width: min(620px, calc(100% - 32px)); display: flex; gap: 8px; padding: 7px; border-radius: 12px; }
+/* dari app.css */ .cmdbar input { flex: 1; min-width: 0; background: rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.08); border-radius: 8px; padding: 10px 12px; outline: none; }
+/* dari app.css */ :root[data-theme="light"] .cmdbar input { background: rgba(255,255,255,.7); border-color: rgba(0,0,0,.08); }
+/* dari app.css */ .cmdbar .btn.primary { padding: 9px 16px; }
+/* dari app.css */ .cmdbar { box-shadow: 0 0 0 1px rgba(224,201,166,.18), 0 12px 40px rgba(0,0,0,.45); }
+/* dari app.css */ .cmdbar:focus-within { box-shadow: 0 0 0 1px rgba(224,201,166,.55), 0 0 30px rgba(224,201,166,.18), 0 12px 40px rgba(0,0,0,.45); }
+/* dari app.css */ .cmdbar { border-radius: 999px; padding: 6px; box-shadow: var(--shadow); }
+/* dari app.css */ .cmdbar input { border-radius: 999px; background: rgba(255,255,255,.07); border-color: transparent; padding-inline: 16px; }
+/* dari app.css */ .cmdbar:focus-within { box-shadow: 0 0 0 1px var(--accent), var(--shadow); }
+/* dari app.css */ :root[data-theme="light"] .cmdbar input { background: rgba(255,255,255,.75); color: var(--text); }
+/* dari app.css */ .cmdbar { width: calc(100% - 16px); bottom: calc(60px + env(safe-area-inset-bottom, 0px)); }
+/* dari app.css */ .cmdbar .btn { padding-inline: 12px; white-space: nowrap; }
+/* dari glass.css */ .odock .cmdbar { position: static; transform: none; width: auto; padding: 0; background: transparent; box-shadow: none; border: 0; }
+/* dari glass.css */ .odock .cmdbar input { background: var(--gl-fill-2); border: 1px solid var(--gl-stroke); }
+/* dari glass.css */ .odock .cmdbar:focus-within { box-shadow: none; }
+/* dari glass.css */ .odock .cmdbar { flex-wrap: wrap; gap: 8px; padding: 10px 12px; border-radius: 20px; background: var(--gl-fill-2); border: 1px solid var(--gl-stroke); box-shadow: var(--gl-hi); align-items: center; }
+/* dari glass.css */ .odock .cmdbar input { flex: 1 0 100%; background: transparent; border: 0; padding: 6px 4px; font-size: 13px; }
+/* dari glass.css */ .odock .cmdbar input:focus { box-shadow: none; outline: none; }
+/* dari glass.css */ .odock #goalgo { width: 36px; height: 36px; padding: 0; border-radius: 50%; font-size: 0; }
+/* dari glass.css */ .odock #goalgo::before { content: '↑'; font-size: 17px; font-weight: 700; }
+/* dari glass.css */ .office-ov.playing #odock .cmdbar { opacity: 1; pointer-events: auto; }
+/* dari identity.css */ .office-ov #goalgo::before { content: none; }
+/* dari office-layout.css */ .office-ov .odock .cmdbar { position: static; transform: none; width: 100%; box-sizing: border-box; display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; padding: 4px 6px; border-radius: 999px; background: var(--gl-fill-2, rgba(255,255,255,.1)); border: 1px solid var(--gl-stroke, rgba(255,255,255,.16)); box-shadow: none; }
+/* dari office-layout.css */ .office-ov .odock .cmdbar input { flex: 1 1 auto; min-width: 0; width: auto; background: transparent; border: 0; border-radius: 0; padding: 0 6px; min-height: 48px; font-size: 16px; box-shadow: none; outline: none; }
+/* dari office-layout.css */ .office-ov .odock .cmdbar:focus-within { border-color: var(--gold, var(--accent)); }
+/* dari office-layout.css */ .office-ov .odock .cmdbar .btn { flex: none; }
+/* dari office-layout.css */ .office-ov .odock #goalgo { width: auto; min-width: 48px; height: 48px; padding: 0 18px; border-radius: 999px; font-size: 16px; font-weight: 650; }
+/* dari office-layout.css */ .office-ov .odock #goalgo::before { content: none; }
+/* dari office-layout.css */ :root[data-theme="light"] .office-ov .odock .cmdbar { background: rgba(0,0,0, .06); border-color: rgba(0,0,0, .14); }
+/* dari office-layout.css */ :root[data-theme] .office-ov .odock .cmdbar { padding: 0; background: transparent; border: 0; gap: 4px; }
+/* dari office-layout.css */ :root[data-theme] .office-ov .odock .cmdbar input { min-height: 36px; font-size: 13.5px; padding: 0 6px; }
+/* dari office-layout.css */ :root[data-theme] .office-ov .odock #goalgo { min-width: 32px; height: 32px; padding: 0; font-size: 14px; width: 32px; min-height: 32px; border-radius: 50%; display: inline-grid; place-items: center; }
+/* dari office-layout.css */ :root[data-theme] .office-ov .odock #odimg { width: 34px; height: 34px; min-width: 34px; min-height: 34px; }
+/* dari office-layout.css */ :root[data-theme] .office-ov .odock #goalgo svg { width: 18px; height: 18px; }

@@ -1,0 +1,27 @@
+# Jalankan: docker compose up -d --build     Hentikan: docker compose down
+# Buka: http://localhost:${RAY_PORT:-4400}/     Panduan: docs/DOCKER.md
+services:
+  ray-agent:
+    build: .
+    image: ray-agent:latest
+    container_name: ray-agent
+    restart: unless-stopped
+    ports:
+      # Lokal: 127.0.0.1 saja. Di VPS pakai reverse proxy (Caddy/Nginx) atau ganti ke "0.0.0.0:4400:4400".
+      - "${RAY_BIND:-127.0.0.1}:${RAY_PORT:-4400}:4400"
+    env_file:
+      - path: .env        # kunci API (Groq dll); boleh tidak ada
+        required: false
+    environment:
+      HOST: 0.0.0.0
+      PORT: "4400"
+      DATA_DIR: /app/data
+    volumes:
+      - ray-data:/app/data   # data tetap ada walau container diganti
+    # Batas aman agar satu container tidak menghabiskan mesin; ubah sesuai VPS.
+    mem_limit: ${RAY_MEM:-2g}
+
+  # Mode pengembangan (opsional): docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+
+volumes:
+  ray-data:

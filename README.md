@@ -106,3 +106,7 @@ public/js/
 Setelah tes sukses, tool `google_sheets_append`, `google_drive_create`, dan `google_calendar_create` tersedia untuk seluruh agen. Setiap eksekusi tercatat di jejak tugas sebagai `external_receipt`.
 
 `npm run reset` mengembalikan data ke kondisi awal (API key tetap disimpan).
+
+## Docker
+
+Satu perintah, tanpa Node di mesin: `docker compose up -d --build`, lalu buka http://localhost:4400/. Panduan lengkap (data, rilis ke VPS): [docs/DOCKER.md](docs/DOCKER.md).

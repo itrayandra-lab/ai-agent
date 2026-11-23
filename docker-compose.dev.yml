@@ -1,0 +1,10 @@
+# Tambahan untuk pengembangan: kode lokal dipasang ke container, perubahan langsung terbaca.
+# Pakai: docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+# (Server memuat modul saat start; setelah mengubah file server/ jalankan: docker compose restart ray-agent.
+#  Berkas public/ langsung terbaca dengan Ctrl+F5.)
+services:
+  ray-agent:
+    volumes:
+      - ./server:/app/server:ro
+      - ./public:/app/public:ro
+      - ray-data:/app/data
